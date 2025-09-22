@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar DOM</title>
+</head>
+<body>
+  <h1 id="judul">Teks Lama</h1>
+  <button onclick="ubahJudul()">Ubah Judul</button>
+
+  
+
+  <!-- <script>
+    // Fungsi untuk ubah teks judul
+    function ubahJudul() {
+      // Ambil elemen dengan id="judul"
+      const judul = document.getElementById("judul");
+
+      judul.textContent = "Belajar DOM Selection";
+
+      // Biar keliatan juga di console
+      console.log("Judul sekarang:", judul.textContent);
+    } -->
+
+
+    <!-- // soal no9 -->
+
+    <p id="paragraf">paragraf 1</p>
+    <p id="paragraf">paragraf 2</p>
+    <p id="paraagraf">paragraf 3</p>
+
+
+    <script>
+        let paragraf = document.querySelectorAll("p");
+    paragraf.forEach((p) => {
+    p.style.color = "blue";
+    });
+
+    
+    
+    
+  </script>
+</body>
+</html>
+
+</body>
+</html>
